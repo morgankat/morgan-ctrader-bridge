@@ -1,0 +1,19 @@
+{
+  "name": "morgan-intelligence-execution-gateway",
+  "version": "2.0.0",
+  "private": true,
+  "description": "MORGAN INTELLIGENCE secure Pepperstone cTrader Open API gateway",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node scripts/check-frontend.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  }
+}

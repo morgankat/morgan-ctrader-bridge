@@ -1,0 +1,37 @@
+services:
+  - type: web
+    name: morgan-intelligence-execution
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: TRADING_ENABLED
+        value: "true"
+      - key: ALLOW_LIVE
+        value: "false"
+      - key: ALLOW_LIVE_AUTO
+        value: "false"
+      - key: MAX_ORDER_VOLUME
+        value: "100000"
+      - key: MAX_OPEN_POSITIONS
+        value: "1"
+      - key: MAX_SL_DISTANCE_PRICE
+        value: "50"
+      - key: APP_ACCESS_KEY
+        sync: false
+      - key: TOKEN_ENCRYPTION_KEY
+        sync: false
+      - key: CTRADER_CLIENT_ID
+        sync: false
+      - key: CTRADER_CLIENT_SECRET
+        sync: false
+      - key: CTRADER_REDIRECT_URI
+        sync: false
+      - key: FRONTEND_URL
+        value: https://morgankat.github.io/silkline/
+      - key: ALLOWED_ORIGINS
+        value: https://morgankat.github.io
