@@ -1,12 +1,12 @@
 # MORGAN INTELLIGENCE — Pepperstone cTrader
 
-This repository contains the MORGAN INTELLIGENCE V3 application package.
+This repository is the destination for the MORGAN INTELLIGENCE V3 application.
 
-## Deployment
-The source archive is stored as `MORGAN_INTELLIGENCE_V3.zip.b64`. The root Dockerfile decodes and extracts it during image build, then runs the Node.js service.
+## Project status
+The repository connection and write permission have been verified. The V3 application package has been prepared and locally checked, but the application source files have not yet been committed here.
 
 ## Required environment variables
-Configure these in the hosting provider's secret/environment settings; never commit real credentials:
+When the application is deployed, configure these in the hosting provider's secret/environment settings. Never commit real credentials:
 - CTRADER_CLIENT_ID
 - CTRADER_CLIENT_SECRET
 - CTRADER_REDIRECT_URI
@@ -15,6 +15,6 @@ Configure these in the hosting provider's secret/environment settings; never com
 - PORT (hosting platform usually supplies this)
 
 ## Safety
-Demo is the default environment. Live trading must remain explicitly armed by the operator. This code has passed local syntax and strategy unit checks, but still requires broker-connected demo verification before live use.
+Demo is the default environment. Live trading must remain explicitly armed by the operator. The package still requires broker-connected demo verification before live use.
 
 Created and developed by MORGAN KATS.
